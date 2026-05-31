@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hizmetlerimiz | wisesolutions</title>
+    <meta name="description" content="wisesolutions; donanım tasarımı, siber güvenlik, yapay zeka, kontrol yazılımları, robotik ve uzaktan eğitim dahil 12 alanda profesyonel teknoloji hizmeti sunar.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .services-subgrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .service-mini-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 2rem 1.75rem;
+            transition: var(--transition-smooth);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .service-mini-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--border-hover);
+            background: var(--bg-card-hover);
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.15);
+        }
+        .service-mini-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 0.75rem;
+            color: #ffffff;
+        }
+        .service-mini-card p {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            line-height: 1.5;
+        }
+        .mini-card-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            background: rgba(99, 102, 241, 0.08);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+            transition: var(--transition-smooth);
+        }
+        .service-mini-card:hover .mini-card-icon {
+            background: var(--gradient-primary);
+            color: #ffffff;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">w</div>
+                <span class="text-gradient" style="text-transform: lowercase;">wisesolutions</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Anasayfa</a>
+                <a href="hakkimizda.html" class="nav-link">Hakkımızda</a>
+                <a href="hizmetlerimiz.html" class="nav-link">Hizmetlerimiz</a>
+                <a href="danismanlik-sistemleri.html" class="nav-link">Danışmanlık Sistemleri</a>
+                <a href="iletisim.html" class="nav-link">İletişim</a>
+                <a href="iletisim.html" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">Bize Ulaşın</a>
+            </nav>
+
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="section-padding" style="padding-top: 140px; padding-bottom: 4rem; background: linear-gradient(180deg, rgba(20, 184, 166, 0.05) 0%, rgba(9, 13, 22, 0) 100%);">
+        <div class="container text-center">
+            <h1 class="text-gradient" style="margin-bottom: 1rem;">Hizmetlerimiz</h1>
+            <p class="text-muted" style="max-width: 600px; margin: 0 auto; font-size: 1.1rem;">Gelişmiş mühendislik, Ar-Ge ve teknoloji alanlarında sunduğumuz 12 ana uzmanlık alanı.</p>
+        </div>
+    </section>
+
+    <!-- DETAILED 12 SERVICES GRID -->
+    <section class="section-padding" style="padding-top: 2rem;">
+        <div class="container">
+            <div class="services-subgrid">
+                
+                <!-- Service 1: Teknolojik Robotik Eğitim -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M12 2v9M8 5h8"/></svg>
+                    </div>
+                    <h3>Teknolojik Robotik Eğitim</h3>
+                    <p>Okullar ve kurumlar için özel tasarlanmış STEM uyumlu robotik kodlama müfredatı, donanım setleri ve eğitici seansları.</p>
+                </div>
+
+                <!-- Service 2: Bilgi Teknolojileri -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon" style="color: var(--secondary); background: rgba(20, 184, 166, 0.08);">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                    </div>
+                    <h3>Bilgi Teknolojileri</h3>
+                    <p>Kurumsal ağ altyapısının tasarlanması, bulut mimarileri kurulumu ve IT süreçlerinin optimizasyonu danışmanlığı.</p>
+                </div>
+
+                <!-- Service 3: Siber Güvenlik -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon" style="color: var(--accent); background: rgba(139, 92, 246, 0.08);">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Siber Güvenlik</h3>
+                    <p>İç ve dış ağ sızma testleri (pentest), zafiyet taramaları, sistem sertleştirme ve acil durum müdahale danışmanlığı.</p>
+                </div>
+
+                <!-- Service 4: Akıllı Kart Uygulamaları -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2" ry="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    </div>
+                    <h3>Akıllı Kart Uygulamaları</h3>
+                    <p>Toplu taşıma, kampüs geçiş, personel takip ve e-cüzdan altyapılarına uyumlu güvenli akıllı kart yazılım entegrasyonu.</p>
+                </div>
+
+                <!-- Service 5: Donanımsal Ürün Kart Üretimi & Tasarımı -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon" style="color: var(--secondary); background: rgba(20, 184, 166, 0.08);">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2" ry="2"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
+                    </div>
+                    <h3>Donanım Kart Tasarımı</h3>
+                    <p>Çok katmanlı PCB kart tasarımları, mikrodenetleyici prototipleme, donanımsal tedarik ve uçtan uca servis sağlayıcılığı.</p>
+                </div>
+
+                <!-- Service 6: Web Hizmetleri -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon" style="color: var(--accent); background: rgba(139, 92, 246, 0.08);">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <h3>Web Hizmetleri</h3>
+                    <p>Modern arayüzlü kurumsal siteler, e-ticaret altyapıları, web tabanlı otomasyonlar ve güvenli API entegrasyonları.</p>
+                </div>
+
+                <!-- Service 7: Radyofrekans ile Tanımlama (RFID) -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 0 1 10 10c0 2.22-.72 4.27-1.93 5.93"/><path d="M14.83 9.17a4 4 0 0 1 0 5.66"/><circle cx="12" cy="12" r="1"/></svg>
+                    </div>
+                    <h3>Radyofrekans Tanımlama (RFID)</h3>
+                    <p>Depo takibi, ürün doğrulama ve envanter yönetimi süreçlerinde kullanılan aktif/pasif RFID sistem tasarımları.</p>
+                </div>
+
+                <!-- Service 8: Kontrol Sistemi Yazılımları -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon" style="color: var(--secondary); background: rgba(20, 184, 166, 0.08);">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 2 18 2 18 6 6 6 6 2"/><rect x="3" y="6" width="18" height="16" rx="2"/><line x1="10" y1="12" x2="14" y2="12"/><line x1="10" y1="16" x2="14" y2="16"/></svg>
+                    </div>
+                    <h3>Kontrol Sistemi Yazılımları</h3>
+                    <p>Endüstriyel cihazlar ve otomasyon panelleri için yüksek kararlılıkta çalışan gerçek zamanlı (RTOS) gömülü yazılımlar.</p>
+                </div>
+
+                <!-- Service 9: Sosyal Mühendislik Testleri -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon" style="color: var(--accent); background: rgba(139, 92, 246, 0.08);">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Sosyal Mühendislik Testleri</h3>
+                    <p>Çalışanlarınızın siber farkındalığını test eden oltalama (phishing) simülasyonları ve güvenlik kültürü eğitim raporlamaları.</p>
+                </div>
+
+                <!-- Service 10: Uzaktan Eğitim Hizmetleri -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                    </div>
+                    <h3>Uzaktan Eğitim Hizmetleri</h3>
+                    <p>Modern LMS altyapılarının kurulması, çevrimiçi sınav sistemleri entegrasyonu ve dijital içerik hazırlığı.</p>
+                </div>
+
+                <!-- Service 11: Mesleki Yeterlilik Kursu -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon" style="color: var(--secondary); background: rgba(20, 184, 166, 0.08);">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <h3>Mesleki Yeterlilik Kursu</h3>
+                    <p>Yazılım geliştirme, robotik kodlama, siber güvenlik analistliği gibi alanlarda sertifikalı ve meslek edindirici eğitimler.</p>
+                </div>
+
+                <!-- Service 12: Yapay Zeka -->
+                <div class="service-mini-card">
+                    <div class="mini-card-icon" style="color: var(--accent); background: rgba(139, 92, 246, 0.08);">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                    </div>
+                    <h3>Yapı Yapay Zeka (AI) Çözümleri</h3>
+                    <p>İşletmenizin veri akışını anlamlandıran makine öğrenmesi algoritmaları, otomatik tahminleme ve akıllı sohbet botları.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- METHODOLOGY TIMELINE -->
+    <section class="section-padding" style="background: rgba(17, 24, 39, 0.2); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="text-gradient">Proje Geliştirme Sürecimiz</h2>
+                <p class="text-muted">Fikir aşamasından fiziksel kart üretimine veya bulut entegrasyonuna kadar izlediğimiz 4 aşamalı yol haritası.</p>
+            </div>
+            
+            <div class="timeline">
+                <!-- Step 1 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>1. Gereksinim Belirleme & Keşif</h3>
+                        <p>Hedeflenen donanım, siber güvenlik veya robotik eğitim ihtiyaçlarının sınırlarını çizer, teknik bir ön şartname hazırlarız.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>2. Ar-Ge Tasarım & Modelleme</h3>
+                        <p>PCB devre tasarımlarını yapar, yazılım ve kontrol algoritmalarını kurar veya eğitim müfredatını bilgisayar ortamında simüle ederiz.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>3. Prototip Üretim & Entegrasyon</h3>
+                        <p>Fiziksel donanım kart üretimi ve sızma testlerini gerçekleştirir, sistemlerinizi Teknopark laboratuvarlarımızda doğrularız.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>4. Teslimat, Eğitim & Canlı Destek</h3>
+                        <p>Sistemleri teslim eder, uzaktan eğitim portalımız veya fiziksel eğitimlerle ekibinizi yetkinleştirip canlı destek sunarız.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">w</div>
+                        <span class="text-gradient" style="text-transform: lowercase;">wisesolutions</span>
+                    </a>
+                    <p>Robotik eğitim, donanım tasarımı, siber güvenlik ve yapay zeka teknolojilerinde yenilikçi çözümler.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Hızlı Linkler</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Anasayfa</a>
+                        <a href="hakkimizda.html">Hakkımızda</a>
+                        <a href="hizmetlerimiz.html">Hizmetlerimiz</a>
+                        <a href="danismanlik-sistemleri.html">Danışmanlık Sistemleri</a>
+                        <a href="iletisim.html">İletişim</a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h4>İletişim Bilgileri</h4>
+                    <div class="footer-links">
+                        <p class="text-muted">E-posta: info@wisesolutions.com.tr</p>
+                        <p class="text-muted">Telefon: +90 (212) 555 0199</p>
+                        <p class="text-muted">Adres: Teknopark İstanbul B Blok No: 12, Pendik / İstanbul</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 wisesolutions. Tüm Hakları Saklıdır.</p>
+                <div class="social-links" style="margin-top: 0;">
+                    <a href="#" class="social-btn" aria-label="LinkedIn">In</a>
+                    <a href="#" class="social-btn" aria-label="Twitter">X</a>
+                    <a href="#" class="social-btn" aria-label="Instagram">Ig</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
